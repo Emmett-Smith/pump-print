@@ -1,0 +1,5 @@
+data/raw/
+data/*.gz
+web/data.js
+.venv/
+__pycache__/
