@@ -1,5 +1,7 @@
 # Pump print: public data against the betting market on tomorrow's gas price
 
+**[Open it in your browser](https://emmett-smith.github.io/pump-print/web/)**. Nothing to install. The day-by-day price replay is left out there because the market does not allow its prices to be republished.
+
 From Aug 24 to Nov 14, 2026, Kalshi listed daily bets on each state's average gas price. This project forecasts the same number from public price history and scores both, hour by hour, on a month held back until the end.
 
 **The main test failed.** At noon the day before, adding the model to the market lowered the error by 6%, but the 95% range includes zero. Practice trades lost money.
